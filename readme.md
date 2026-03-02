@@ -27,3 +27,14 @@ git lfs track "*.zip"
 2. git lfs track "*.png"
 3. git add <文件路径>
 4. git commit -m "手动添加 LFS 文件"
+
+文件下载
+| 文件名 | 下载地址 |
+| --- | --- |
+| aTrustInstaller | [aTrustInstaller](./aTrustInstaller[https@intra.ebidding.com.cn@60443].exe) |
+| ChromeSetup | [ChromeSetup.exe](./ChromeSetup.exe) |
+| Git-2.32.0.2-64-bit.exe | [Git-2.32.0.2-64-bit.exe](./Git-2.32.0.2-64-bit.exe) |
+| node-v14.16.1-x64.msi | [node-v14.16.1-x64.msi](./node-v14.16.1-x64.msi) |
+| nvm-1.2.2-setup.zip | [nvm-1.2.2-setup.zip](./nvm-1.2.2-setup.zip) |
+| Postman-win64-7.12.0-Setup.exe | [Postman-win64-7.12.0-Setup.exe](./Postman-win64-7.12.0-Setup.exe) |
+| VSCodeUserSetup-x64-1.103.2.exe | [VSCodeUserSetup-x64-1.103.2.exe](./VSCodeUserSetup-x64-1.103.2.exe) |
